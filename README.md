@@ -1,18 +1,148 @@
-# Hola hola!
-¡Hola! Soy un ingeniero informático especializado en Inteligencia Artificial con una pasión insaciable por aprender y resolver problemas complejos. Con 24 años y desde Cali, Colombia, estoy constantemente buscando formas de sobresalir y hacer una diferencia en el mundo tecnológico. Mi objetivo es no solo seguir creciendo en mis conocimientos, sino también colaborar en proyectos desafiantes que me permitan aportar y aprender al mismo tiempo.<br><br>Me motiva la idea de innovar y de utilizar la tecnología para mejorar el futuro, especialmente en áreas como la automatización, el análisis de datos y el desarrollo de soluciones inteligentes. Siempre busco ser parte de equipos donde el trabajo colaborativo sea clave, pero también disfruto de los desafíos individuales que requieren creatividad y un enfoque fuera de lo común.<br><br>Estoy abierto a nuevas oportunidades y proyectos emocionantes que me permitan seguir expandiendo mis habilidades y conocimientos. Si estás buscando a alguien apasionado, con ganas de crecer y listo para enfrentar nuevos retos, ¡me encantaría ser parte de tu equipo!<br><br>¡Hablemos y construyamos algo increíble juntos! 💻✨
+# <div align="center">Juan Sebastian Montoya Franco</div>
 
+<br />
 
-## 🌐 Redes sociales:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/cbastian_) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/juansebastian.montoyafranco/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/juan_s_montoya) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/juansebastianmontoyafranco/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@cbastianpriv) 
+<div align="center">
 
-# 💻 Conocimientos:
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Pug](https://img.shields.io/badge/Pug-FFF?style=for-the-badge&logo=pug&logoColor=A86454) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Vagrant](https://img.shields.io/badge/vagrant-%231563FF.svg?style=for-the-badge&logo=vagrant&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 Estadísticas:
-![](https://github-readme-stats.vercel.app/api?username=JuanSebastianMontoyaFranco&theme=monokai&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=JuanSebastianMontoyaFranco&theme=monokai&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=JuanSebastianMontoyaFranco&theme=monokai&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Ingeniero Informatico | Especialista en IA | Desarrollador Full-Stack
+
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=900&color=0A66C2&center=true&vCenter=true&width=700&lines=Conecta+conmigo+en+mis+redes;LinkedIn+%7C+Instagram+%7C+TikTok+%7C+Discord" alt="Redes animadas" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/juansebastianmontoyafranco/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/juan_s_montoya">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.tiktok.com/@cbastianpriv">
+    <img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://discord.gg/cbastian_">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+</div>
+
+<br />
+<br />
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:22C55E&height=120&section=header&text=Construyendo%20soluciones%20con%20IA&fontSize=28&fontColor=ffffff&animation=fadeIn" alt="banner" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=JuanSebastianMontoyaFranco&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Sobre mi
+
+Soy ingeniero informatico de Cali, Colombia, enfocado en el desarrollo de soluciones basadas en inteligencia artificial, analitica de datos y tecnologias web modernas. Me gusta construir productos que conecten una buena idea con una ejecucion real, util, escalable y bien pensada.
+
+Disfruto trabajar en retos donde se mezclan aprendizaje continuo, resolucion de problemas y vision de producto. Me interesa participar en proyectos donde la tecnologia tenga impacto, especialmente en automatizacion, analisis de informacion, software inteligente y experiencias digitales bien construidas.
+
+## Perfil profesional
+
+- Desarrollo de aplicaciones impulsadas por inteligencia artificial
+- Construccion de productos full-stack con enfoque practico y orientado a resultados
+- Analisis de datos, entrenamiento de modelos y experimentacion en machine learning
+- Diseno de APIs, arquitectura backend e integracion de servicios
+- Implementacion de soluciones en la nube y entornos de despliegue modernos
+- Capacidad de aprendizaje rapido, autonomia y enfoque en mejora continua
+
+## En que me enfoco
+
+```text
+IA aplicada | Automatizacion | Backend | Desarrollo web | Datos | Cloud
+```
+
+## Stack principal
+
+### Lenguajes
+
+![Python](https://img.shields.io/badge/Python-22314E?style=for-the-badge&logo=python&logoColor=FFD43B)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F1F1F?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F4C81?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-8B3A3A?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-5D67A8?style=for-the-badge&logo=php&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-BB2E7A?style=for-the-badge&logo=graphql&logoColor=white)
+
+### Desarrollo web
+
+![React](https://img.shields.io/badge/React-0E7490?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2F6B3B?style=for-the-badge&logo=node.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5B3FD1?style=for-the-badge&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-BF4E30?style=for-the-badge&logo=html5&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5A189A?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Pug](https://img.shields.io/badge/Pug-8C6A43?style=for-the-badge&logo=pug&logoColor=white)
+
+### IA, datos y machine learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-CB6E17?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-B7472A?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-CC7A00?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-2A2550?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-24476B?style=for-the-badge&logo=numpy&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-A61B1B?style=for-the-badge&logo=keras&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-315A9A?style=for-the-badge&logo=mlflow&logoColor=white)
+
+### Nube, bases de datos y DevOps
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-8A4B08?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![Supabase](https://img.shields.io/badge/Supabase-166534?style=for-the-badge&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-245C3A?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1E4C68?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-264D73?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-264653?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-155E75?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-5B3CC4?style=for-the-badge&logo=terraform&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-7F1D1D?style=for-the-badge&logo=apache&logoColor=white)
+
+### Herramientas de trabajo
+
+![Git](https://img.shields.io/badge/Git-B9482A?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-A9441F?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-4D7C0F?style=for-the-badge&logo=swagger&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-A43A5E?style=for-the-badge&logo=figma&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-16697A?style=for-the-badge&logo=arduino&logoColor=white)
+![Vagrant](https://img.shields.io/badge/Vagrant-1F5AA6?style=for-the-badge&logo=vagrant&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-2B2B2B?style=for-the-badge&logo=unrealengine&logoColor=white)
+
+## Fortalezas
+
+- Pensamiento analitico para transformar problemas complejos en soluciones accionables
+- Capacidad para moverme entre investigacion, desarrollo e implementacion
+- Mentalidad de producto: no solo construir, sino construir con proposito
+- Buena adaptacion a equipos colaborativos y entornos de alto aprendizaje
+
+## Actualmente interesado en
+
+- Proyectos de inteligencia artificial aplicada
+- Automatizacion de procesos y herramientas inteligentes
+- Desarrollo de plataformas web con impacto real
+- Oportunidades de colaboracion en tecnologia, datos e innovacion
+
+## Contacto
+
+Si tienes un proyecto interesante, una idea para construir, o una oportunidad profesional donde pueda aportar con IA, desarrollo o analitica, estare encantado de conectar contigo.
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/juansebastianmontoyafranco/">
+    <img src="https://img.shields.io/badge/Conectemos%20por%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar en LinkedIn" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <sub>Perfil orientado a la construccion de tecnologia util, escalable y con impacto.</sub>
+</div>
